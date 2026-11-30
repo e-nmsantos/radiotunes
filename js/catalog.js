@@ -748,21 +748,6 @@
         desc: "Play Music, Play Life • Rotterdam" 
       },
       { 
-        id: "m_se_1", 
-        name: "Sveriges Radio P3", 
-        stream_url: "https://sverigesradio.se/topsy/direkt/srapi/164.mp3", 
-        category: "Música", 
-        genre: "Nordic Pop & Hits", 
-        country: "Suécia", 
-        region: "Europa",
-        flag: "🇸🇪", 
-        lat: 59.3293, lon: 18.0686, city: "Estocolmo",
-        bit_rate: 192, 
-        image: "https://static-cdn.sr.se/images/3632/2276510_512_512.jpg",
-        color: "from-yellow-400 to-blue-600",
-        desc: "Ny musik och aktuellt • Stockholm" 
-      },
-      { 
         id: "m_no_1", 
         name: "NRK P1 Oslo", 
         stream_url: "https://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_mp3_h", 
