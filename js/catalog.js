@@ -141,14 +141,14 @@
       { 
         id: "m_10", 
         name: "Rádio Renascença", 
-        stream_url: "https://22593.live.streamtheworld.com/RADIO_RENASCENCAAAC.aac", 
+        stream_url: "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCA.mp3", 
         category: "Notícias", 
         genre: "Informação & Família", 
         country: "Portugal", 
         region: "Portugal",
         flag: "🇵🇹", 
         lat: 38.7223, lon: -9.1393, city: "Lisboa",
-        bit_rate: 128, 
+        bit_rate: 64, 
         image: "https://rrsite-images.azureedge.net/favicon/apple-touch-icon.png",
         color: "from-blue-600 to-sky-500",
         desc: "A par com o mundo • Lisboa" 
